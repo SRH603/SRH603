@@ -13,8 +13,6 @@
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%3E+Hello%2C+World.+I+am+Athmyx;%3E+Student+%2F+Developer+%2F+Builder" alt="Typing SVG" />
-
 <br>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=SRH603&color=0d1117&style=for-the-badge&labelColor=0d1117&label=PROFILE+VIEWS)](https://github.com/SRH603)
@@ -30,9 +28,9 @@
 ## About Me
 
 ```yaml
-name: Athmyx
+name: SRH603
 role: Student / Developer
-website: athmyx.com
+website: None
 status: "Always learning"
 ```
 
