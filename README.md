@@ -38,7 +38,7 @@ status: "Always learning"
 
 <div align="center">
 
-### `[ CORE SYSTEMS ]`
+### `[ CORE SYSTEMS ]` 
 
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00ff41)
 ![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=00ff41)
